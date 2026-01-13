@@ -41,7 +41,7 @@ $ (env) python
 >>>     db.create_all()
 >>> exit()
 ```
-5. Run the app
+6. Run the app
 ```bash
 $ (env) python app.py
 ```
