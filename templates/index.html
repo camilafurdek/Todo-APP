@@ -1,12 +1,12 @@
 {% extends 'base.html'%}
 
 {% block head %} 
- <title> Task Master </title>
+ <title> TO do list </title>
 {% endblock %}
 
 {% block body %}
 <div class = 'content'>
-    <h1 style = "text-align: center">TaskMaster</h1>
+    <h1 style = "text-align: center">To do list</h1>
     {%if tasks|length < 1%}
         <h4 style = "text-align: center">You have no tasks. Create one below !</h4>
     {%else%}
